@@ -38,7 +38,6 @@ import org.bukkit.plugin.java.JavaPlugin;
 import org.bukkit.potion.PotionType;
 import org.jetbrains.annotations.NotNull;
 
-@SuppressWarnings("UnstableApiUsage")
 public final class LightBlocks extends JavaPlugin implements Listener {
 	private GriefPreventionHandler griefPreventionHandler;
 	private WorldGuardHandler worldGuardHandler;
